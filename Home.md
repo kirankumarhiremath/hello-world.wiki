@@ -47,3 +47,4 @@ Print recursively all submounts for the selected filesystems. The restrictions d
               OLD-OPTIONS
                      available for umount and remount actions
 
+![1](https://github.com/kirankumarhiremath/hello-world/blob/master/Capture.PNG)
