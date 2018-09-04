@@ -48,3 +48,5 @@ Print recursively all submounts for the selected filesystems. The restrictions d
                      available for umount and remount actions
 
 ![1](https://github.com/kirankumarhiremath/hello-world/blob/master/Capture.PNG)
+
+![2](https://github.com/kirankumarhiremath/hello-world/blob/master/Capture1.PNG)
